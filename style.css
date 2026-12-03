@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    color: pink;
+    text-align: center;
+    font-family: "Imperial Script", cursive;
+    font-size: 55px;
+
+    text-shadow:
+        -2px -2px 0 black,
+         2px -2px 0 black,
+        -2px  2px 0 black,
+         2px  2px 0 black;
+}
+
+h1 {
+    font-family: "Asset", serif;
+    font-size: 100px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: "Asset", serif;
+    font-size: 80px;
+}
+
+h3 {
+    font-family: "Asset", serif;
+    font-size: 70px;
+}
+
+p {
+    font-family: "Imperial Script", cursive;
+    font-size: 55px;
+}
+
+li {
+    font-family: "Imperial Script", cursive;
+    font-size: 55px;
+}
+
+a {
+    font-family: "Imperial Script", cursive;
+    font-size: 55px;
+    color: pink;
+}
+
+img {
+    width: 300px;
+    box-shadow: 2px 2px 4px black;
+}
+
+
+body{
+    color : rgba(251, 1, 1, 0.72);
+    text-shadow : 2px 2px 4px black;
+}
+
+body {
+    margin: 0;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image: url("wallpapersite.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    filter: blur(8px);
+    z-index: -1;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+}
